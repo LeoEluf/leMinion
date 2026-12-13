@@ -1,6 +1,16 @@
 {
     "pack": {
-        "pack_format": 81,
-        "description": "§bAccess for more: §eplanetminecraft.com/member/leoeluf"
+        "min_format": [
+            129,
+            0
+        ],
+        "max_format": [
+            129,
+            0
+        ],
+        "description": {
+            "text": "LeMinions v1.4.3 | Minecraft Java 26.4",
+            "color": "aqua"
+        }
     }
 }

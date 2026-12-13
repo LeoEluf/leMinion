@@ -1,6 +1,3 @@
-execute as @e[type=text_display,tag=leMinions.minion_display] if score @s leMinions.id = @e[tag=leMinions.minion,limit=1,sort=nearest] leMinions.id run tag @s add this
-
-$scoreboard players set @n[tag=this,tag=leMinions.minion_display,limit=1] leMinions.timer $(time)
-$data merge entity @n[type=text_display,limit=1,tag=this,tag=leMinions.minion_display] {text:'$(text)'}
-
-tag @e remove this
+scoreboard players operation #minion_id leMinions.temp = @s leMinions.id
+$execute as @e[type=text_display,tag=leMinions.minion_display,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run scoreboard players set @s leMinions.timer $(time)
+$execute as @e[type=text_display,tag=leMinions.minion_display,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run data merge entity @s {text:'$(text)'}

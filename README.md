@@ -1,4 +1,4 @@
-# 🌟 LeMinions v1.4 - For Minecraft 1.21.7 🌟
+# 🌟 LeMinions v1.4.3 - For Minecraft Java 26.4 🌟
 
 🎉 **Welcome to LeMinions!**  
 Inspired by the minions from Hypixel SkyBlock, this Minecraft **datapack** adds friendly little helpers to your world that mine and collect resources for you — all with some fun twists and upgrades!

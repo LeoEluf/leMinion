@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:match_tool",
+  "predicate": {
+    "items": "minecraft:stick",
+    "predicates": {
+      "minecraft:custom_data": {
+        "drop_contents": 1
+      }
+    }
+  }
+}

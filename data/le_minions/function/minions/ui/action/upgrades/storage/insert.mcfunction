@@ -10,6 +10,8 @@ $execute store result score #upgrade leMinions.temp run data get storage le_mini
 scoreboard players operation #max_storage leMinions.temp += #upgrade leMinions.temp
 execute store result entity @s data.leMinions.max_storage int 1 run scoreboard players get #max_storage leMinions.temp
 
+scoreboard players reset @s leMinions.capacity
+
 #update ui
 $data modify entity @s data.leMinions.ui.upgrades.$(slot) set value {id: "$(id)", slot: $(slot)}
 $data modify entity @s data.leMinions.ui.upgrades.$(slot) merge from storage le_minions:stats upgrades.storage."$(id)"

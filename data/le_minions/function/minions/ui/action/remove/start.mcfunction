@@ -22,12 +22,16 @@ execute if data entity @s data.leMinions.ui.upgrades.13 run function le_minions:
 execute if data entity @s data.leMinions.ui.upgrades.14 run function le_minions:minions/ui/action/remove/drop_upgrade with entity @s data.leMinions.ui.upgrades.14
 
 #items
+execute store result score #items leMinions.temp run data get entity @s data.leMinions.item_count
 execute if score #items leMinions.temp matches 1.. run loot insert ~ ~ ~ loot le_minions:minions/items
 execute if score #items leMinions.temp matches 1.. run data modify block ~ ~ ~ Items[{id: "minecraft:structure_void"}].id set from entity @s data.leMinions.stats.item
 
 #spawn
-loot spawn ~ ~ ~ mine ~ ~ ~ stick[custom_data={drop_contents:1b}]
+loot spawn ~ ~ ~ mine ~ ~ ~ stick[custom_data={drop_contents:1}]
 setblock ~ ~ ~ air
 
 #kill entities
-execute as @e if score @s leMinions.id = @e[tag=leMinions.minion,limit=1,sort=nearest] leMinions.id run kill @s
+scoreboard players operation #minion_id leMinions.temp = @s leMinions.id
+execute as @e[type=armor_stand,tag=leMinions.minion_as,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run kill @s
+execute as @e[type=text_display,tag=leMinions.minion_display,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run kill @s
+kill @s

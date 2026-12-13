@@ -1,18 +1,24 @@
 {
     "pools": [
         {
-            "rolls": {
-                "type": "minecraft:score",
-                "target": {
-                    "type": "minecraft:fixed",
-                    "name": "#items"
-                },
-                "score": "leMinions.temp"
-            },
+            "rolls": 1,
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "minecraft:structure_void"
+                    "name": "minecraft:structure_void",
+                    "modifier": [
+                        {
+                            "type": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:score",
+                                "target": {
+                                    "type": "minecraft:fixed",
+                                    "name": "#items"
+                                },
+                                "score": "leMinions.temp"
+                            }
+                        }
+                    ]
                 }
             ]
         }

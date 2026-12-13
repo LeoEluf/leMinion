@@ -1,0 +1,5 @@
+#storage data
+data modify storage le_minions:stats upgrades.storage set value {"minecraft:hopper": {storage: 128, name: "Hopper", rarity: "Common"}, "minecraft:chest": {storage: 192, name: "Chest", rarity: "Uncommon"}, "minecraft:barrel": {storage: 256, name: "Barrel", rarity: "Rare"}, "minecraft:trapped_chest": {storage: 320, name: "Trapped Chest", rarity: "Epic"}, "minecraft:ender_chest": {storage: 384, name: "Ender Chest", rarity: "Legendary"}, "minecraft:shulker_box": {storage: 448, name: "Shulker Box", rarity: "Mythic"}}
+
+#fuel data
+data modify storage le_minions:stats upgrades.fuel set value {"minecraft:charcoal": {efficiency: 2, name: "Charcoal", rarity: "Common"}, "minecraft:coal": {efficiency: 4, name: "Coal", rarity: "Uncommon"},"minecraft:coal_block": {efficiency: 6, name: "Block of Coal", rarity: "Rare"},"minecraft:heart_of_the_sea": {efficiency: 8, name: "Heart of the Sea", rarity: "Epic"},"minecraft:nether_star": {efficiency: 10, name: "Nether Star", rarity: "Legendary"},"minecraft:dragon_egg": {efficiency: 40, name: "Dragon Egg", rarity: "Mythic"}}

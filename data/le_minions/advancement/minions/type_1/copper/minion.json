@@ -31,7 +31,7 @@
         "craft_minion": {
             "trigger": "minecraft:recipe_crafted",
             "conditions": {
-                "recipe_id": "le_minions:minions/type_1/copper"
+                "recipes": "le_minions:minions/type_1/copper"
             }
         }
     },

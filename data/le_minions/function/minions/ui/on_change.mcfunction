@@ -1,4 +1,5 @@
-data modify storage le_minions:stats minion set from storage le_minions:stats minion
+# Scope player selection to this barrel update.
+tag @a[tag=this_player] remove this_player
 
 #on input
 function le_minions:minions/ui/get_player
@@ -16,11 +17,11 @@ data remove storage le_minions:ui in
 data modify storage le_minions:ui in append from storage le_minions:ui temp[{components:{"minecraft:custom_data":{leMinions:{}}}}]
 
 #on click
-execute if data storage le_minions:ui in[0].components.custom_data.leMinions.empty run data remove storage ui in[0]
+execute if data storage le_minions:ui in[0].components."minecraft:custom_data".leMinions.empty run data remove storage le_minions:ui in[0]
 execute if data storage le_minions:ui in[0] unless data storage le_minions:ui in[1] run return run function le_minions:minions/ui/on_click
 
 #refresh
 function le_minions:minions/ui/refresh
-tag @a remove this_player
+tag @a[tag=this_player] remove this_player
 
 #data modify entity @s data.leMinions.ui.previous set from block ~ ~-1 ~ Items

@@ -1,3 +1,4 @@
-#if data entity @s Items[{components:{"minecraft:custom_data":{leMinions:{}}}}] as @e[tag=leMinions.minion,limit=1,sort=nearest] 
-execute if entity @a[distance=..10] at @s positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh
+execute unless data entity @s Items[{components:{"minecraft:custom_data":{leMinions:{}}}}] run return 0
 data remove entity @s Items[{components:{"minecraft:custom_data":{leMinions:{}}}}]
+# The position is still the minion's. Switch the executor back from the cart.
+execute if entity @p[distance=..10] as @e[type=marker,tag=leMinions.minion,distance=..0,limit=1] positioned ~ ~-1 ~ run function le_minions:minions/ui/refresh

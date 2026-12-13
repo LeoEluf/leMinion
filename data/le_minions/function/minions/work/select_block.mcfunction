@@ -1,4 +1,6 @@
-#get block from grid 
+$execute unless data storage le_minions:stats filtered_grid[$(id)] run return 0
+
+#get block from grid
 $data modify storage le_minions:stats final_block set from storage le_minions:stats filtered_grid[$(id)]
 
 #set block as marker stats block

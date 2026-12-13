@@ -7,11 +7,10 @@ $execute store result score #upgrade leMinions.temp run data get entity @s data.
 scoreboard players operation #max_storage leMinions.temp -= #upgrade leMinions.temp
 execute store result entity @s data.leMinions.max_storage int 1 run scoreboard players get #max_storage leMinions.temp
 
+scoreboard players reset @s leMinions.capacity
+
 #return item
-execute in overworld run data remove block 99999 -64 99999 Items
-$execute in overworld unless data entity @s data.leMinions.ui.upgrades.$(slot){id: "minecraft:shulker_box"} run data modify block 99999 -64 99999 Items[{Slot:0b}].id set from entity @s data.leMinions.ui.upgrades.$(slot).id
-$execute in overworld if data entity @s data.leMinions.ui.upgrades.$(slot){id: "minecraft:shulker_box"} run data modify block 99999 -64 99999 Items[{Slot:0b}].id set from entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id
-execute in overworld run loot give @p[tag=this_player] mine 99999 -64 99999 stick[custom_data={drop_contents:1b}]
+$function le_minions:minions/ui/action/upgrades/give_storage with entity @s data.leMinions.ui.upgrades.$(slot)
 
 #remove
 $data remove entity @s data.leMinions.ui.upgrades.$(slot)
