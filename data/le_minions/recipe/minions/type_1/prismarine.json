@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.prismarine",
+    "category": "redstone",
+    "pattern": [
+        "bkb",
+        "kpk",
+        "bkb"
+    ],
+    "key": {
+        "b": [
+            "minecraft:prismarine"
+        ],
+        "k": [
+            "minecraft:prismarine_crystals"
+        ],
+        "p": [
+            "minecraft:diamond_pickaxe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:guardian_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:guardian_spawn_egg",
+                    "type": "1",
+                    "material": "prismarine",
+                    "time_action": "1800"
+                }
+            },
+            "minecraft:item_name": "§5Prismarine Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a ",
+                "§7barrel and it will start generating ",
+                "§7and collecting the desired material! ",
+                "§7Check out its head on the barrel",
+                "§7to learn more about it.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

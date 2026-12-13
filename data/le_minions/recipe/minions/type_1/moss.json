@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.moss",
+    "category": "redstone",
+    "pattern": [
+        "bkb",
+        "kpk",
+        "bkb"
+    ],
+    "key": {
+        "b": [
+            "minecraft:moss_block"
+        ],
+        "k": [
+            "minecraft:bone_meal"
+        ],
+        "p": [
+            "minecraft:stone_shovel"
+        ]
+    },
+    "result": {
+        "id": "minecraft:mooshroom_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:mooshroom_spawn_egg",
+                    "type": "1",
+                    "material": "moss",
+                    "time_action": "450"
+                }
+            },
+            "minecraft:item_name": "§2Moss Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a ",
+                "§7barrel and it will start generating ",
+                "§7and collecting the desired material! ",
+                "§7Check out its head on the barrel",
+                "§7to learn more about it.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

@@ -1,1 +1,1 @@
-$give @p[tag=this_player] $(shulker_box_id)
+$return run give @p[tag=this_player] $(shulker_box_id)

@@ -1,29 +1,16 @@
-#sound
-execute as @a[tag=this_player] at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1 1
-
-#update max storage
+# Refuse capacity reductions that would strand stored resources.
 function le_minions:minions/stats/get_stats
-$execute store result score #upgrade leMinions.temp run data get entity @s data.leMinions.ui.upgrades.$(slot).storage
+$execute store result score #upgrade leMinions.temp run data get entity @s data.leMinions.ui.upgrades.$(slot).storage 1
 scoreboard players operation #max_storage leMinions.temp -= #upgrade leMinions.temp
+execute if score #items leMinions.temp > #max_storage leMinions.temp run tellraw @p[tag=this_player,distance=..10] {text:"Collect stored items before removing this storage upgrade.",color:"red"}
+execute if score #items leMinions.temp > #max_storage leMinions.temp run return fail
+
+scoreboard players set #delivery_result leMinions.temp 0
+$execute store result score #delivery_result leMinions.temp run function le_minions:minions/ui/action/upgrades/return_upgrade {slot:"$(slot)"}
+execute unless score #delivery_result leMinions.temp matches 1.. run return fail
 execute store result entity @s data.leMinions.max_storage int 1 run scoreboard players get #max_storage leMinions.temp
-
 scoreboard players reset @s leMinions.capacity
-
-#return item
-$function le_minions:minions/ui/action/upgrades/give_storage with entity @s data.leMinions.ui.upgrades.$(slot)
-
-#remove
 $data remove entity @s data.leMinions.ui.upgrades.$(slot)
-
-#if more items than storage, return to player
-execute unless score #items leMinions.temp > #max_storage leMinions.temp run return 0
-
-scoreboard players operation #count leMinions.temp = #items leMinions.temp
-scoreboard players operation #count leMinions.temp -= #max_storage leMinions.temp
-
-execute store result storage le_minions:ui return.count int 1 run scoreboard players get #count leMinions.temp
-data modify storage le_minions:ui return.item set from entity @s data.leMinions.stats.item
-
-function le_minions:minions/ui/action/upgrades/storage/remove/return_item with storage le_minions:ui return
-
-data modify entity @s data.leMinions.item_count set from entity @s data.leMinions.max_storage
+tag @s add leMinions.ui_dirty
+execute as @a[tag=this_player] at @s run playsound minecraft:block.note_block.pling master @s ~ ~ ~ 1 1 1
+return 1

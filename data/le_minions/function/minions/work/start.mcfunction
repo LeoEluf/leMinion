@@ -1,5 +1,7 @@
 function le_minions:minions/work/get_grid/start
-execute unless data storage le_minions:stats get_grid.grid[] run return 0
+execute if score #grid_valid leMinions.temp matches 0 run return 0
+execute if data entity @s data.leMinions{type:"3"} run return run function le_minions:minions/work/crop
 
 # Fill an empty position first. When the grid is filled, harvest a matching block.
-function le_minions:minions/work/get_work {filter_block:"1",fail_cmd:'function le_minions:minions/work/get_work {filter_block:"0",fail_cmd:"return 0",type:"break"}',type:"place"}
+execute if data storage le_minions:stats get_grid.place[0] run return run function le_minions:minions/work/get_work {list:"place",work:"place"}
+execute if data storage le_minions:stats get_grid.harvest[0] run function le_minions:minions/work/get_work {list:"harvest",work:"break"}

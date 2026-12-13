@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.chorus_fruit",
+    "category": "redstone",
+    "pattern": [
+        "bkb",
+        "kpk",
+        "bkb"
+    ],
+    "key": {
+        "b": [
+            "minecraft:end_stone"
+        ],
+        "k": [
+            "minecraft:chorus_fruit"
+        ],
+        "p": [
+            "minecraft:diamond_hoe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:shulker_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:shulker_spawn_egg",
+                    "type": "3",
+                    "material": "chorus_fruit",
+                    "time_action": "900"
+                }
+            },
+            "minecraft:item_name": "§5Chorus Fruit Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a ",
+                "§7barrel and it will start generating ",
+                "§7and collecting the desired material! ",
+                "§7Check out its head on the barrel",
+                "§7to learn more about it.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

@@ -1,15 +1,20 @@
-execute store result score #items leMinions.temp run data get entity @s data.leMinions.item_count
-$execute unless score #items leMinions.temp matches $(count).. run return 0
+execute as @p[tag=this_player,distance=..10] at @s run playsound minecraft:block.ender_chest.open master @s ~ ~ ~ 1 1.5 1
 
-#sound
-execute as @p[tag=this_player] at @s run playsound minecraft:entity.experience_orb.pickup master @s ~ ~ ~ 100 2 1
-
-#give item
-$execute store success score #delivered leMinions.temp run give @p[tag=this_player] $(item) $(count)
-execute unless score #delivered leMinions.temp matches 1 run return 0
-
-#remove score
-$scoreboard players remove #items leMinions.temp $(count)
-execute store result entity @s data.leMinions.item_count int 1 run scoreboard players get #items leMinions.temp
-
-scoreboard players reset @s leMinions.capacity
+# A stale icon may request more than remains; use the current stock.
+execute unless entity @p[tag=this_player,distance=..10] run return 0
+# A shift-clicked menu icon is not real inventory cargo.
+clear @p[tag=this_player,distance=..10] *[custom_data~{leMinions:{}}]
+scoreboard players set #available leMinions.temp 0
+$execute store result score #available leMinions.temp run data get entity @s data.leMinions.stock[{id:"$(item)"}].count 1
+execute unless score #available leMinions.temp matches 1.. run return 0
+$data modify storage le_minions:ui stock_delivery set value {item:"$(item)"}
+function le_minions:minions/ui/action/inventory_space/start
+$scoreboard players set #to_take leMinions.temp $(count)
+scoreboard players operation #to_take leMinions.temp < #available leMinions.temp
+scoreboard players operation #to_take leMinions.temp < #inv_free leMinions.temp
+scoreboard players operation #to_take leMinions.temp < #64 leMinions.temp
+execute unless score #to_take leMinions.temp matches 1.. run return 0
+execute store result storage le_minions:ui stock_delivery.take int 1 run scoreboard players get #to_take leMinions.temp
+execute store result score #given leMinions.temp run function le_minions:minions/ui/action/deliver_item with storage le_minions:ui stock_delivery
+execute unless score #given leMinions.temp matches 1.. run return fail
+return run scoreboard players get #to_take leMinions.temp

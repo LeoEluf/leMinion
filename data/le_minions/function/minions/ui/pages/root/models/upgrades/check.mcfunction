@@ -1,0 +1,11 @@
+# A real stack replacing an installed icon is validated before the old upgrade is returned.
+execute if data entity @s data.leMinions.ui.upgrades.1 if data block ~ ~ ~ Items[{Slot:1b}] unless data block ~ ~ ~ Items[{Slot:1b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/storage/replace {slot:"1"}
+execute if data entity @s data.leMinions.ui.upgrades.2 if data block ~ ~ ~ Items[{Slot:2b}] unless data block ~ ~ ~ Items[{Slot:2b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/storage/replace {slot:"2"}
+execute if data entity @s data.leMinions.ui.upgrades.10 if data block ~ ~ ~ Items[{Slot:10b}] unless data block ~ ~ ~ Items[{Slot:10b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/fuel/replace {slot:"10"}
+execute if data entity @s data.leMinions.ui.upgrades.11 if data block ~ ~ ~ Items[{Slot:11b}] unless data block ~ ~ ~ Items[{Slot:11b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/fuel/replace {slot:"11"}
+
+# Inputs are real stacks in a vanished placeholder slot.
+execute unless data entity @s data.leMinions.ui.upgrades.1 if data block ~ ~ ~ Items[{Slot:1b}] unless data block ~ ~ ~ Items[{Slot:1b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/storage/start {slot:"1"}
+execute unless data entity @s data.leMinions.ui.upgrades.2 if data block ~ ~ ~ Items[{Slot:2b}] unless data block ~ ~ ~ Items[{Slot:2b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/storage/start {slot:"2"}
+execute unless data entity @s data.leMinions.ui.upgrades.10 if data block ~ ~ ~ Items[{Slot:10b}] unless data block ~ ~ ~ Items[{Slot:10b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/fuel/start {slot:"10"}
+execute unless data entity @s data.leMinions.ui.upgrades.11 if data block ~ ~ ~ Items[{Slot:11b}] unless data block ~ ~ ~ Items[{Slot:11b}].components."minecraft:custom_data".leMinions run function le_minions:minions/ui/action/upgrades/fuel/start {slot:"11"}

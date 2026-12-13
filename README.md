@@ -1,4 +1,4 @@
-# 🌟 LeMinions v1.4.3 - For Minecraft Java 26.4 🌟
+# 🌟 LeMinions v1.5 - For Minecraft Java 26.4 🌟
 
 🎉 **Welcome to LeMinions!**  
 Inspired by the minions from Hypixel SkyBlock, this Minecraft **datapack** adds friendly little helpers to your world that mine and collect resources for you — all with some fun twists and upgrades!
@@ -39,6 +39,8 @@ Watch this quick showcase to learn how to use LeMinions:
 
 LeMinions are customizable auto-miners that work *for you*! They’re easy to craft, place, and manage — and they’re loaded with personality.
 
+New minions and recipes: [21 additions in version 1.5](docs/novos-minions-1.5.md). See the [full changelog](CHANGELOG.md).
+
 ## 🛠️ Included Minions
 
 - ⛏ Cobblestone, Coal, Copper, Diamond, Emerald, Gold  
@@ -54,6 +56,14 @@ LeMinions are customizable auto-miners that work *for you*! They’re easy to cr
 4. 🎛️ Use the Barrel to upgrade and configure your Minion!
 
 ---
+
+## 🎛️ Barrel Interface
+
+The 27-slot barrel now combines storage upgrades (1–2), the minion head (5), fuel (10–11), stored products (13–15), chest export (22), collect all and storage information (24), and pickup (26). Slots 19–20 are reserved for future upgrades. Fuel bonuses add together, up to an 80% reduction in action interval. Fuel upgrades are persistent; this version does not consume them over time.
+
+To upgrade an existing world, replace the datapack and run `/reload`. Loaded minions migrate immediately; minions in unloaded chunks migrate when those chunks load. The marker keeps its stock, upgrade stacks, extraction and seed settings. You can run `/reload` again safely.
+
+For wheat and beetroot minions, click the minion head to toggle seed collection. The setting is saved on each minion.
 
 ## ⚙️ Configuration
 

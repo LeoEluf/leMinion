@@ -1,0 +1,13 @@
+{
+    "values": [
+        "#minecraft:replaceable",
+        "#minecraft:fire",
+        "minecraft:air",
+        "minecraft:cave_air",
+        "minecraft:void_air",
+        "minecraft:water",
+        "minecraft:lava",
+        "minecraft:bubble_column",
+        "minecraft:powder_snow"
+    ]
+}

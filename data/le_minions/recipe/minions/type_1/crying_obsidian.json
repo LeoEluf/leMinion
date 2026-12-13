@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.crying_obsidian",
+    "category": "redstone",
+    "pattern": [
+        "bkb",
+        "kpk",
+        "bkb"
+    ],
+    "key": {
+        "b": [
+            "minecraft:crying_obsidian"
+        ],
+        "k": [
+            "minecraft:obsidian"
+        ],
+        "p": [
+            "minecraft:diamond_pickaxe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:enderman_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:enderman_spawn_egg",
+                    "type": "1",
+                    "material": "crying_obsidian",
+                    "time_action": "3000"
+                }
+            },
+            "minecraft:item_name": "§6Crying Obsidian Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a ",
+                "§7barrel and it will start generating ",
+                "§7and collecting the desired material! ",
+                "§7Check out its head on the barrel",
+                "§7to learn more about it.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

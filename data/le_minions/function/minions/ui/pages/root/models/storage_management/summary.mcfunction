@@ -1,0 +1,2 @@
+# pages/root/models/storage_summary.mcfunction
+$data modify storage le_minions:ui mask[{Slot:24b}] set value {Slot:24b,id:"minecraft:stick",count:1,components:{"minecraft:item_model":"bundle","minecraft:item_name":'§a§lCollect All§r',"minecraft:lore":['§7Used: §b$(used)§7 / §f$(capacity) items§r','','§e| Click to collect all§r'],"minecraft:custom_data":{leMinions:{cmd:"function le_minions:minions/ui/action/collect_all/start"}}}}

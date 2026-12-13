@@ -20,4 +20,7 @@ $data modify entity @s data.leMinions.ui.upgrades.$(slot) merge from storage le_
 $execute if items block ~ ~ ~ container.$(slot) #minecraft:shulker_boxes run data modify entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id set from storage le_minions:stats upgrades.item.shulker_box_id
 
 #update count and adjust return
+$data modify entity @s data.leMinions.ui.upgrades.$(slot).stack set from block ~ ~ ~ Items[{Slot:$(slot)b}]
+$data modify entity @s data.leMinions.ui.upgrades.$(slot).stack.count set value 1
 $function le_minions:minions/ui/action/upgrades/update_return_item {slot: "$(slot)", count: "$(count)"}
+tag @s add leMinions.ui_dirty

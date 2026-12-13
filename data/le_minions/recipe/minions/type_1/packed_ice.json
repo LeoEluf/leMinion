@@ -1,0 +1,51 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.packed_ice",
+    "category": "redstone",
+    "pattern": [
+        "bkb",
+        "kpk",
+        "bkb"
+    ],
+    "key": {
+        "b": [
+            "minecraft:packed_ice"
+        ],
+        "k": [
+            "minecraft:ice"
+        ],
+        "p": [
+            "minecraft:iron_pickaxe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:polar_bear_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:polar_bear_spawn_egg",
+                    "type": "1",
+                    "material": "packed_ice",
+                    "time_action": "1200"
+                }
+            },
+            "minecraft:item_name": "§5Packed Ice Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a ",
+                "§7barrel and it will start generating ",
+                "§7and collecting the desired material! ",
+                "§7Check out its head on the barrel",
+                "§7to learn more about it.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}
