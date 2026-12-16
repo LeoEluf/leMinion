@@ -9,8 +9,9 @@
 [![Version](https://img.shields.io/badge/version-1.5-57c7b6)](https://github.com/LeoEluf/leMinion/tree/v1.5)
 ![Minecraft Java](https://img.shields.io/badge/Minecraft_Java-26.4-5f9d46)
 ![Minions](https://img.shields.io/badge/minions-46-7f67d5)
+[![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
-[Install](#installation) · [Minions](#minions) · [Barrel controls](#barrel-controls) · [Upgrades](#upgrades) · [Updating a world](#updating-a-world)
+[Install](#installation) · [Minions](#minions) · [Barrel controls](#barrel-controls) · [Upgrades](#upgrades) · [Updating a world](#updating-a-world) · [License](#license)
 
 </div>
 
@@ -115,5 +116,17 @@ Check a few existing minions after updating, including one in a chunk that was i
 - Improved item preservation, shared access validation and migration of existing minions.
 - Added 21 minions with recipes and advancements, bringing the catalog to 46.
 - Added an operator command that gives every minion for testing.
+
+## License
+
+Copyright © 2024–2026 LeoEluf.
+
+The original source code and functional datapack files of LeMinions, including version 1.5, are licensed under the [GNU General Public License, version 3 only](LICENSE) (SPDX: `GPL-3.0-only`).
+
+You may use, study, modify, and redistribute the covered work in accordance with the GPLv3. If you distribute modified versions, you must comply with the license, including its source code and license notice requirements.
+
+The project's original branding artwork, including the original visual elements of `pack.png`, is not included in this GPL license grant. All rights to those original branding elements are reserved. Third-party content, names, and trademarks remain subject to their respective owners' rights. LeMinions is not an official Minecraft product and is not affiliated with Mojang or Hypixel.
+
+Older release archives may not yet include the license file; the full license is available in this repository.
 
 Found a problem or have an idea? [Open a GitHub issue](https://github.com/LeoEluf/leMinion/issues). Created by [LeoEluf](https://github.com/LeoEluf).
