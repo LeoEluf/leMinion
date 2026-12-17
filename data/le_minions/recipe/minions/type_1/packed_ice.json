@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:polar_bear_spawn_egg",
                     "type": "1",
                     "material": "packed_ice",
-                    "time_action": "1200"
+                    "time_action": "900"
                 }
             },
             "minecraft:item_name": "§5Packed Ice Minion",

@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:cow_spawn_egg",
                     "type": "1",
                     "material": "mycelium",
-                    "time_action": "800"
+                    "time_action": "600"
                 }
             },
             "minecraft:item_name": "§eMycelium Minion",

@@ -1,4 +1,8 @@
 $execute unless data storage le_minions:stats upgrades.fuel."$(id)" run return 0
+# The same item as the installed one keeps the upgrade and returns the whole new stack.
+scoreboard players set #same_stack leMinions.temp 0
+$execute store result score #same_stack leMinions.temp run function le_minions:minions/ui/action/upgrades/same_stack {slot:"$(slot)"}
+execute if score #same_stack leMinions.temp matches 1 run return run function le_minions:minions/ui/action/upgrades/same_feedback
 execute store result score #new_efficiency leMinions.temp run data get entity @s data.leMinions.efficiency 1
 $execute store result score #old_efficiency leMinions.temp run data get entity @s data.leMinions.ui.upgrades.$(slot).efficiency 1
 $execute store result score #added_efficiency leMinions.temp run data get storage le_minions:stats upgrades.fuel."$(id)".efficiency 1

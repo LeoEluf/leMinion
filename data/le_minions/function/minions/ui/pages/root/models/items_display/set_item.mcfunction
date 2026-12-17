@@ -1,2 +1,2 @@
 # pages/root/models/items_display/set_item.mcfunction
-$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,count:$(take),id:"$(id)",components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/action/get_item {item:"$(id)",count:$(take)}'}},"minecraft:lore":['§7Stored: §b$(count)§r','','§e| Click to collect $(take) items§r']}}
+$data modify storage le_minions:ui mask[{Slot:$(slot)b}] set value {Slot:$(slot)b,count:$(take),id:"$(id)",components:{"minecraft:custom_data":{leMinions:{cmd:'function le_minions:minions/ui/action/take_item {item:"$(id)",count:$(take)}'}},"minecraft:lore":['§7Stored: §b$(count)§r','','§e| Click to collect $(take) items§r']}}

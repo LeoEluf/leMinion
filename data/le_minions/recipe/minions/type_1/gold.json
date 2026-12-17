@@ -32,16 +32,12 @@
                     "spawn_egg": "minecraft:blaze_spawn_egg",
                     "type": "1",
                     "material": "gold",
-                    "time_action": "2400"
+                    "time_action": "2100"
                 }
             },
             "minecraft:item_name": "§aGold Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
                 " ",
                 "§9§lLEMINIONS"
             ]
@@ -49,4 +45,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

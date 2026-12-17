@@ -1,0 +1,48 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "minion.pale_oak",
+    "category": "redstone",
+    "pattern": [
+        "lsl",
+        "sas",
+        "lsl"
+    ],
+    "key": {
+        "l": [
+            "minecraft:pale_oak_log"
+        ],
+        "s": [
+            "minecraft:pale_oak_sapling"
+        ],
+        "a": [
+            "minecraft:iron_axe"
+        ]
+    },
+    "result": {
+        "id": "minecraft:creaking_spawn_egg",
+        "components": {
+            "minecraft:entity_data": {
+                "id": "minecraft:marker",
+                "Tags": [
+                    "leMinions.minion_setup",
+                    "new"
+                ],
+                "data": {
+                    "spawn_egg": "minecraft:creaking_spawn_egg",
+                    "type": "4",
+                    "material": "pale_oak",
+                    "time_action": "240"
+                }
+            },
+            "minecraft:item_name": "§aPale Oak Minion",
+            "minecraft:lore": [
+                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
+                "§7It grows and chops a small pale oak tree on the side chosen in its menu.",
+                " ",
+                "§9§lLEMINIONS"
+            ]
+        },
+        "count": 1
+    },
+    "show_notification": true
+}

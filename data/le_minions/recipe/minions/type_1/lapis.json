@@ -32,7 +32,7 @@
                     "spawn_egg": "minecraft:squid_spawn_egg",
                     "type": "1",
                     "material": "lapis",
-                    "time_action": "2400"
+                    "time_action": "1800"
                 }
             },
             "minecraft:item_name": "§aLapis Minion",
@@ -49,4 +49,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

@@ -36,11 +36,7 @@
             },
             "minecraft:item_name": "§2Sweet Berries Minion",
             "minecraft:lore": [
-                "§7Place this minion on top of a ",
-                "§7barrel and it will start generating ",
-                "§7and collecting the desired material! ",
-                "§7Check out its head on the barrel",
-                "§7to learn more about it.",
+                "§7Place this minion on top of a barrel and it will start generating and collecting the desired material! Check out its head on the barrel to learn more about it.",
                 " ",
                 "§9§lLEMINIONS"
             ]

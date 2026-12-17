@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:bee_spawn_egg",
                     "type": "1",
                     "material": "pale_moss",
-                    "time_action": "900"
+                    "time_action": "600"
                 }
             },
             "minecraft:item_name": "§ePale Moss Minion",

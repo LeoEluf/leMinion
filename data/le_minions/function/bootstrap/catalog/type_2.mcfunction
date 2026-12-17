@@ -1,5 +1,5 @@
 ###type 2
-data modify storage le_minions:stats 2.layout set value "'§7To activate your minion, place it as follows: §r', ' §b■ ■ ■ ■ ■§r', ' §b■ ■ ■ ■ ■§r', ' §b■ ■ §eM §b■ ■§r ', ' §b■ ■ ■ ■ ■§r', ' §b■ ■ ■ ■ ■§r', '', ' §b■ >> Air with solid block below ', ' §eM >> Minion'"
+data modify storage le_minions:stats 2.layout set value "'§bPlace: §7on top of a barrel.', '§bNeeds: §7a solid block under each of the 24 spots around the barrel, so the block does not fall.', '§bKeep free: §7those 24 spots, at barrel level.'"
 
 data modify storage le_minions:stats 2.gravel set value {time_action: 200, color: "986894", profile: {id:[I;-179913475,-335461343,-1225947364,1674420365],properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGEzNzAwODk2MTE3ZmQ5NDg4OWIwMjE2ZDEyNGYxZTY3ZTRmMGU5Y2EzYjA0ZDE2OGY4NDlhMjk3YmUyMDQ3ZCJ9fX0="}]}, name: "§bGravel", block: "gravel", item: "gravel", count: 1, tool: "minecraft:wooden_shovel", sounds: {place: "playsound minecraft:block.gravel.place block @a[distance=..20] ~ ~ ~ 1 1 1", break: "playsound minecraft:block.gravel.break block @a[distance=..20] ~ ~ ~ 1 1 1"}}
 

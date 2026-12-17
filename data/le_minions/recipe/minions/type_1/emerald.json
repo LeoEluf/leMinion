@@ -32,7 +32,7 @@
                     "spawn_egg": "minecraft:slime_spawn_egg",
                     "type": "1",
                     "material": "emerald",
-                    "time_action": "5400"
+                    "time_action": "6000"
                 }
             },
             "minecraft:item_name": "§aEmerald Minion",
@@ -49,4 +49,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

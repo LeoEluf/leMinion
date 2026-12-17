@@ -1,8 +1,8 @@
-execute unless data entity @s data.leMinions.ui{mask_schema:2b} run tag @s add leMinions.ui_dirty
-# Snapshot the block entity once; the other comparisons use storage.
+# Missing mask_schema is handled once by minions/schema_gate; the dirty tag persists until a refresh succeeds.
 execute if entity @s[tag=leMinions.new_minion] run return 0
-execute if data entity @s data.leMinions.ui.input_ambiguous positioned ~ ~-1 ~ run return run function le_minions:minions/check_player/changed
+execute if entity @s[tag=leMinions.ui_ambiguous] positioned ~ ~-1 ~ run return run function le_minions:minions/check_player/changed
 
+# Snapshot the block entity once; the other comparisons use storage.
 data modify storage le_minions:ui current set value []
 data modify storage le_minions:ui current set from block ~ ~-1 ~ Items
 data modify storage le_minions:ui compared set value []

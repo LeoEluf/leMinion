@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:piglin_spawn_egg",
                     "type": "1",
                     "material": "endstone",
-                    "time_action": "200"
+                    "time_action": "300"
                 }
             },
             "minecraft:item_name": "§aEnd Stone Minion",
@@ -48,4 +48,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

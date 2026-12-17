@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:enderman_spawn_egg",
                     "type": "1",
                     "material": "crying_obsidian",
-                    "time_action": "3000"
+                    "time_action": "2400"
                 }
             },
             "minecraft:item_name": "§6Crying Obsidian Minion",

@@ -31,7 +31,7 @@
                     "spawn_egg": "minecraft:ghast_spawn_egg",
                     "type": "1",
                     "material": "quartz",
-                    "time_action": "2100"
+                    "time_action": "1200"
                 }
             },
             "minecraft:item_name": "§aQuartz Minion",
@@ -48,4 +48,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

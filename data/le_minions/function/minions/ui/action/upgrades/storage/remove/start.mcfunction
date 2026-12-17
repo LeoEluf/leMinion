@@ -2,7 +2,7 @@
 function le_minions:minions/stats/get_stats
 $execute store result score #upgrade leMinions.temp run data get entity @s data.leMinions.ui.upgrades.$(slot).storage 1
 scoreboard players operation #max_storage leMinions.temp -= #upgrade leMinions.temp
-execute if score #items leMinions.temp > #max_storage leMinions.temp run tellraw @p[tag=this_player,distance=..10] {text:"Collect stored items before removing this storage upgrade.",color:"red"}
+execute if score #items leMinions.temp > #max_storage leMinions.temp run tellraw @p[tag=this_player] {text:"Collect stored items before removing this storage upgrade.",color:"red"}
 execute if score #items leMinions.temp > #max_storage leMinions.temp run return fail
 
 scoreboard players set #delivery_result leMinions.temp 0

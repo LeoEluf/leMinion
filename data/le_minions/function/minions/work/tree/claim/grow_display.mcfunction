@@ -1,0 +1,2 @@
+# Executor: wood minion marker in the sapling stage. Argument: dir (side of the cycle). Enlarges its own sapling display on that side.
+$execute as @e[type=block_display,tag=leMinions.tree_claim,tag=leMinions.tree_$(dir),distance=..6] if score @s leMinions.id = #minion_id leMinions.temp run data merge entity @s {transformation:{translation:[0.075f,0f,0.075f],scale:[0.85f,0.85f,0.85f]},interpolation_duration:10,start_interpolation:0}

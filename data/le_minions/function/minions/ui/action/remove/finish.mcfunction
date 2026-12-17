@@ -27,4 +27,6 @@ data remove storage le_minions:stats pickup_egg
 scoreboard players operation #minion_id leMinions.temp = @s leMinions.id
 execute as @e[type=armor_stand,tag=leMinions.minion_as,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run kill @s
 execute as @e[type=text_display,tag=leMinions.minion_display,distance=..2] if score @s leMinions.id = #minion_id leMinions.temp run kill @s
+# Wood minions: the sapling display or tree claim goes with the minion. Real logs and leaves stay for the player.
+execute as @e[type=block_display,tag=leMinions.tree_claim,distance=..6] if score @s leMinions.id = #minion_id leMinions.temp run kill @s
 kill @s

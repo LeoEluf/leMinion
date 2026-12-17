@@ -4,7 +4,7 @@
             "id": "minecraft:cave_spider_spawn_egg"
         },
         "title": "Netherite Minion",
-        "description": "Collect §b4x netherite ingots§a, §b4x netherite blocks§a and §b1x nether star§a",
+        "description": "Collect §b4x ancient debris§a, §b3x netherite scrap§a, §b1x netherite pickaxe§a and §b1x nether star§a",
         "frame": "task",
         "show_toast": false,
         "announce_to_chat": false
@@ -16,9 +16,9 @@
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:netherite_ingot",
+                        "items": "minecraft:ancient_debris",
                         "count": {
-                          "min": 4
+                            "min": 4
                         }
                     }
                 ]
@@ -29,9 +29,9 @@
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:netherite_block",
+                        "items": "minecraft:netherite_scrap",
                         "count": {
-                          "min": 4
+                            "min": 3
                         }
                     }
                 ]
@@ -42,10 +42,17 @@
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:nether_star",
-                        "count":{
-                          "min": 4
-                        }
+                        "items": "minecraft:netherite_pickaxe"
+                    }
+                ]
+            }
+        },
+        "star": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:nether_star"
                     }
                 ]
             }
@@ -60,6 +67,9 @@
         ],
         [
             "tool"
+        ],
+        [
+            "star"
         ]
     ],
     "rewards": {

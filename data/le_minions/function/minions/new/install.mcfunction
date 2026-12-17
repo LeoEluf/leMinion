@@ -11,7 +11,7 @@ summon text_display ~ ~1.3 ~ {Tags:["leMinions.minion_display","leMinions.new_mi
 
 summon armor_stand ~ ~ ~ {Tags:["leMinions.minion_as","leMinions.new_minion"],Small:true,Invulnerable:true,NoGravity:true,NoBasePlate:true,ShowArms:true,DisabledSlots:4144959,equipment: {mainhand: {count: 1, id: "minecraft:wooden_pickaxe"}, head: {count: 1, id: "minecraft:player_head"}, chest: {count: 1, id: "minecraft:leather_chestplate"}, legs: {count: 1, id: "minecraft:leather_leggings"}, feet: {count: 1, id: "minecraft:leather_boots"}},Pose:{Head:[0f,0f,0f],LeftArm:[0f,0f,345f],RightArm:[0f,0f,15f]}}
 
-summon marker ~ ~ ~ {Tags:["leMinions.minion","leMinions.working","leMinions.new_minion", "leMinions.minion_setup"],data:{leMinions:{item_count:0, stock:[], max_storage: 64, efficiency: 0, stats_schema:1, ui_schema:2, content_schema:1, release_schema:1}}}
+summon marker ~ ~ ~ {Tags:["leMinions.minion","leMinions.working","leMinions.new_minion", "leMinions.minion_setup"],data:{leMinions:{item_count:0, stock:[], max_storage: 64, efficiency: 0, stats_schema:1, ui_schema:2, content_schema:1, release_schema:1, catalog_schema:1}}}
 
 #setup
 scoreboard players add .global leMinions.id 1
@@ -26,6 +26,8 @@ data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinio
 execute if data entity @s data{type:"1"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"2"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value -1
 execute if data entity @s data{type:"3"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.pos.y set value 0
+# Wood minions start with the north planting side; the menu button in slot 23 changes it.
+execute if data entity @s data{type:"4"} run data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.wood set value {dir:"north"}
 
 data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.dp_version set from storage le_minions:stats dp_version.version
 $data modify entity @e[tag=leMinions.new_minion,limit=1,type=marker] data.leMinions.stats set from storage le_minions:stats $(type).$(material)

@@ -3,18 +3,21 @@
     "group": "minion.netherite",
     "category": "redstone",
     "pattern": [
-        "bob",
-        "opo",
-        "bob"
+        "dsd",
+        "sps",
+        "dnd"
     ],
     "key": {
-        "b": [
-            "minecraft:netherite_block"
+        "d": [
+            "minecraft:ancient_debris"
         ],
-        "o": [
-            "minecraft:netherite_ingot"
+        "s": [
+            "minecraft:netherite_scrap"
         ],
         "p": [
+            "minecraft:netherite_pickaxe"
+        ],
+        "n": [
             "minecraft:nether_star"
         ]
     },
@@ -48,4 +51,4 @@
         "count": 1
     },
     "show_notification": true
-}
+}

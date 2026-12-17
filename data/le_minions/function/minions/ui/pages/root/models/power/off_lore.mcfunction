@@ -1,0 +1,6 @@
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value '§7Status: §cturned off§r'
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value ''
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value '§7Nothing is produced, grown, harvested or exported, and the minion makes no work sounds.'
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value '§7Turning it on resumes from the same point: the action timer was frozen, not reset.'
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value ''
+data modify storage le_minions:ui mask[{Slot:6b}].components."minecraft:lore" append value '§e| Click to turn on§r'

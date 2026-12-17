@@ -25,6 +25,12 @@ execute store result storage le_minions:ui head.time_action float 0.1 run scoreb
 data modify storage le_minions:ui head.time_action_txt set string storage le_minions:ui head.time_action 0 -1
 function le_minions:minions/ui/pages/root/models/minion_head/init with storage le_minions:ui head
 
+#Power (slot 6): ON/OFF button with the status lines
+function le_minions:minions/ui/pages/root/models/power/button
+
+#Planting side (wood minions only; slot 23 is a filler icon for the other types)
+execute if data entity @s data.leMinions{type:"4"} run function le_minions:minions/ui/pages/root/models/tree/side
+
 #Items Display
 data modify storage le_minions:ui mask[{Slot:13b}] set value {Slot:13b,id:"stick",components:{"minecraft:custom_data":{leMinions:{empty:1b}},"minecraft:tooltip_display":{hide_tooltip:true},"item_model":"minecraft:white_stained_glass_pane"}}
 data modify storage le_minions:ui mask[{Slot:14b}] set value {Slot:14b,id:"stick",components:{"minecraft:custom_data":{leMinions:{empty:1b}},"minecraft:tooltip_display":{hide_tooltip:true},"item_model":"minecraft:white_stained_glass_pane"}}
@@ -48,4 +54,4 @@ function le_minions:minions/ui/pages/root/models/storage_management/progress
 data remove storage le_minions:ui stock_summary
 
 #Remove Minion
-data modify storage le_minions:ui mask[{Slot:26b}] set value {Slot:26b,id:"stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/remove/start"}},"item_model":"bedrock","minecraft:item_name":"§cPickup Minion","minecraft:lore":["§7Returns the minion and its contents.","","§e| Click to pickup"]}}
+data modify storage le_minions:ui mask[{Slot:26b}] set value {Slot:26b,id:"stick",components:{"minecraft:custom_data":{leMinions:{cmd:"execute positioned ~ ~1 ~ run function le_minions:minions/ui/action/remove/start"}},"item_model":"bedrock","minecraft:item_name":"§cPickup Minion","minecraft:lore":["§7Returns the minion and its contents.","","§e| Click to pickup"]}}

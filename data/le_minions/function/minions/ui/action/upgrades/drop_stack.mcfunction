@@ -1,5 +1,3 @@
-# Legacy upgrades only carry an ID. Prefer the exact original stack when available.
-$data modify storage le_minions:stats transfer_item set value {id:"$(id)",count:1}
-$execute if data entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id run data modify storage le_minions:stats transfer_item.id set from entity @s data.leMinions.ui.upgrades.$(slot).shulker_box_id
-$execute if data entity @s data.leMinions.ui.upgrades.$(slot).stack run data modify storage le_minions:stats transfer_item set from entity @s data.leMinions.ui.upgrades.$(slot).stack
+# Drops an installed upgrade as an item at the current position (minion removal, and the fallback of return_stack).
+$function le_minions:minions/ui/action/upgrades/stack_item with entity @s data.leMinions.ui.upgrades.$(slot)
 return run function le_minions:minions/item/drop
